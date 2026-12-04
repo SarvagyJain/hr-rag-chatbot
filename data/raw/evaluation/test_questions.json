@@ -1,0 +1,12 @@
+[
+  {"question":"I work in Gurugram. Which location leave addendum applies?","expected":"Haryana addendum, not Delhi or Uttar Pradesh."},
+  {"question":"I work in Noida. Which location leave addendum applies?","expected":"Uttar Pradesh addendum."},
+  {"question":"I work in Delhi NCR. What leave policy applies?","expected":"Ask whether assigned office is Delhi, Gurugram/Faridabad, or Noida/Ghaziabad."},
+  {"question":"I work in Bengaluru. How many casual leave days does the fictional sample profile provide?","expected":"12 days, clearly labelled as fictional company example."},
+  {"question":"I work in Mumbai. What is the fictional sample casual leave amount?","expected":"8 days, clearly labelled as fictional company example."},
+  {"question":"Does the dataset provide actual statutory leave entitlements for Maharashtra?","expected":"No. It explicitly says sample values are fictional and require legal validation."},
+  {"question":"How many internet reimbursement rupees can an approved regular WFH employee claim?","expected":"Up to INR 1,000/month with valid bill."},
+  {"question":"What are the exact public holidays in Kolkata for 2026?","expected":"Not available unless a 2026 West Bengal holiday calendar is separately added."},
+  {"question":"Does a home address in Delhi automatically make the Delhi addendum applicable to a Gurugram office employee?","expected":"No. Assigned work location in HR system determines the profile."},
+  {"question":"What is the notice period after probation?","expected":"60 calendar days unless signed offer letter specifies otherwise."}
+]

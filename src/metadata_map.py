@@ -83,6 +83,8 @@ def build_metadata(pdf_path: Path) -> dict:
         "version": version,
         "effective_date": effective,
     }
+    if meta["scope"] == "location" and meta["category"] == "other":
+        meta["category"] = "leave"  # all state addenda are leave policy addenda
     meta.update(OVERRIDES.get(filename, {}))
     if "state" in OVERRIDES.get(filename, {}):
         meta["scope"] = "location" if meta["state"] != "ALL" else "common"
